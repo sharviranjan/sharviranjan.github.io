@@ -1,0 +1,15 @@
+# Private source material and design notes
+/resume.*
+/SPEC.md
+/Screenshot*.png
+/.hallmark/
+/.playwright-mcp/
+/evidence/
+
+# Local environment and system files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
