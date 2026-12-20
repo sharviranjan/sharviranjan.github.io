@@ -1,6 +1,8 @@
-# AveFold
+# Sharvi Ranjan | Machine Learning Engineer
 
-AveFold is a terminal-inspired portfolio for **Sharvi Ranjan**, a machine learning engineer. It pairs a walkthrough of a call quality automation project with examples of prompt engineering, LLM evaluation, and time-series forecasting.
+[View my portfolio](https://sharviranjan.github.io/)
+
+This portfolio shows how I automated call quality reviews, compared audio and text models, and forecast satellite telemetry. You can explore the projects on the page or ask about my experience in the built-in terminal.
 
 [Quick start](#quick-start) · [Ask my card](#ask-my-card) · [Project files](#project-files) · [Original Codex prompt](#original-codex-prompt)
 
@@ -42,7 +44,7 @@ To update the profile, edit the text in `index.html`. Keep the `data-fact` attri
 The prompt below is reproduced verbatim. It references a private résumé that is excluded from this repository. To reuse the prompt, supply your own profile Markdown file in a fresh working folder. The finished site runs without that file.
 
 <details>
-<summary>Read the full prompt used to build AveFold</summary>
+<summary>Read the full Codex prompt</summary>
 
 ```text
 MISSION
